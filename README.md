@@ -4,6 +4,8 @@ An English fan translation of *Kidou Senshi Gundam 0079: The War for Earth* (Ban
 SLPS-00815 / SLPS-00816, two discs) for the Sony PlayStation, by **shadwolf-labs**. The game is an interactive movie with
 live actors and computer graphics that retells the start of the Mobile Suit Gundam story, with a Japanese voice track.
 
+**Also known as:** Mobile Suit Gundam 0079: The War for Earth, Kidou Senshi Gundam 0079. **Platform:** PlayStation (PS1 / PSX).
+
 **Current version: 1.0** (23 December 2026). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
