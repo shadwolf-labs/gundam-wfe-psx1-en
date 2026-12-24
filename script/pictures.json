@@ -1,0 +1,37 @@
+{
+ "HIST01": "Earth faced the threat of pollution and explosive population growth. Its governments founded the Earth Federation and began emigration into space. Space colony clusters called \"Sides\" were built at the Lagrange points, where the gravity of Earth and the Moon balances. With emigration, humanity named the new era the Universal Century.",
+ "HIST40": "By U.C. 0040, forty years after emigration began, over 40% of humanity lived in space, and peace and prosperity there seemed set to continue. But once the original target was met, the program was gradually cut back. Friction grew between the space settlers and those still on Earth, mainly an elite of Federation officials and the like.",
+ "HIST52": "Around this time, the belief that Earth is the sacred cradle of humanity merged with nationalism within each Side to form an ideology called Contolism. It spread quickly among the space settlers who wanted self-rule. Its advocate, Zeon Zum Deikun, put it into practice in Side 3, the space city farthest from Earth, and won enormous support.",
+ "HIST58": "U.C. 0058. In Side 3, Zeon Zum Deikun proclaimed a republic and declared its autonomy as the Republic of Zeon. The Federation government responded with economic pressure on the Republic, and put silent pressure on the other Sides as well by building up the Federation space forces.",
+ "HIST68": "The Republic of Zeon met the Federation's economic pressure with peaceful diplomacy. Then its leader, Zeon Deikun, suddenly died of illness. Some called it an assassination, but Chancellor Degwin Sodo Zabi became the next premier. He purged the politicians loyal to Deikun and set up a dictatorship by his own family, the Zabis.",
+ "HIST69": "Premier Degwin Zabi named himself Sovereign, renamed the Republic the Principality of Zeon, and rapidly turned it into a military state under the dictatorship of the Zabi family. The tension between the Federation and Zeon would last nearly ten years, until Zeon finally began its war of independence.",
+ "HIST1A": "1. January 3, U.C. 0079. The Principality of Zeon began a war of independence against the Federation, at once launching indiscriminate nuclear, biological and gas attacks on the garrisons at Sides 1, 2 and 4. It then began Operation British: to drop a Side 2 colony onto Jaburo, the Federation Forces headquarters in South America.",
+ "HIST1B": "But the colony strayed from its course toward Jaburo and came down on Australia. The damage was so great that it changed the shape of the continent.",
+ "HIST2A": "2. In this war, Zeon sent new humanoid weapons, mobile suits, into battle with great success. Minovsky particles, discovered by the physicist Dr. Minovsky, made radar and other radio devices useless. In visual-range space combat, the mobility of mobile suits proved highly effective against the Federation's warships.",
+ "HIST2B": "The Zaku, a mobile suit fielded in great numbers, gave Zeon's forces a major advantage.",
+ "HIST3A": "3. January 15. The Federation gathered what was left of its space fleet and met Zeon's forces in the space around Side 5. This, the largest fleet battle in history, became known as the Battle of Loum. Both sides took heavy damage, and Side 5, where it was fought, was completely destroyed.",
+ "HIST3B": "In this battle a young Zeon pilot named Char Aznable, flying a custom red Zaku, sank five Federation battleships single-handed. From then on, the Federation Forces feared him as the Red Comet.",
+ "HIST4A": "4. In just a few weeks of fighting, nearly half of humanity died. After the Battle of Loum, the leaders of both sides, appalled by the scale of the losses, met to set rules of war. On January 31 they signed the Antarctic Treaty, which banned nuclear arms and other weapons of mass destruction.",
+ "HIST5A": "5. February 7. Zeon began its full-scale invasion of Earth. The Earth Attack Force, commanded by Colonel Garma Zabi, the youngest son of Sovereign Degwin, sent down landing units built around mobile suits and took North America. California Base was built as the stronghold for the attack on Earth.",
+ "HIST6A": "6. After North America, Zeon's mobile suit units seized key points in Europe, Africa and elsewhere on Earth. By March, more than half of all the continents were under Zeon's control. But both sides were exhausted, and the war settled into a stalemate. An eerie calm lay over the world before the storm broke once more.",
+ "HIST7A": "7. To counter the Zaku, the Federation Forces launched Operation V: the development of mobile suits, and the building of a new space battleship to carry them. Field tests of the prototype mobile suits were held in secret at Side 7, the space colony farthest from Side 3.",
+ "HIST8A": "8. Zeon's intelligence network got wind of Operation V. Then Lieutenant Commander Char Aznable's special unit, on a mission to sweep up guerrillas, happened to spot the Federation's new space battleship heading for Side 7. To find out what secrets the Federation was hiding in the colony, Commander Char sent a squad of Zakus into Side 7...",
+ "CHAPHED": [
+  "Outbreak of War",
+  "Mobile Suits",
+  "Battle of Loum",
+  "Antarctic Treaty",
+  "Landing on Earth",
+  "Stalemate",
+  "Operation V",
+  "Contact"
+ ],
+ "OPT_SPR2": [
+  "The standard mode. The game is set to its normal difficulty.",
+  "A mode for beginners. The game is easier in this mode.",
+  "Plays back the footage of your game up to the point you have reached."
+ ],
+ "DEATH1": "The Earth Federation Forces lost\nthe RX-78 Gundam, and with it\nprecious combat data...",
+ "DEATH2": "With the loss of the RX-78 Gundam,\nthe Federation's mobile suit program\nhas been set back badly...",
+ "DEATH3": "The RX-78 Gundam was destroyed.\nZeon's invasion will now bear down\neven harder on the Federation..."
+}

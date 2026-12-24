@@ -1,0 +1,28 @@
+# Original discs and test discs: never commit
+*.bin
+*.cue
+*.img
+*.iso
+*.m3u
+*.xdelta
+/test_*/
+# Anything extracted from the discs, and analysis output
+/work/
+/captures/
+# Emulator files: BIOS, memory cards, save states
+*.mcd
+*.mcr
+*.sav
+*.sstate
+scph*.bin
+__pycache__/
+# The game's Japanese text (the English is in script/movies.json and script/pictures.json)
+/script/movies/
+/script/pictures_ja.json
+/script/*.xlsx
+# Private working notes
+/CLAUDE.md
+/CLAUDE_CODE_PROMPT.md
+/REVIEW_LOG.md
+/docs/PLAN.md
+/docs/progress.md
